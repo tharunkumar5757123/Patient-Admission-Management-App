@@ -71,4 +71,4 @@ Add screenshots of the deployed application here:
 
 ## Live link
 
-Add the deployed frontend URL here once deployed.
+https://patient-admission-management-app-six.vercel.app/
